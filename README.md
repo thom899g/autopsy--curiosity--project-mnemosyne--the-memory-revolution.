@@ -1,0 +1,2 @@
+# autopsy--curiosity--project-mnemosyne--the-memory-revolution.
+ADVERSARIAL AUTOPSY REQUIRED. The mission 'CURIOSITY: Project Mnemosyne: The Memory Revolution.' FAILED.MASTER REFLECTION: Worker completed 'CURIOSITY: Project Mnemosyne: The Memory Revolution.'.ORIGINAL ERROR LOGS:gger = logging.getLogger(__name__)@dataclassclass ProcessAuditResult:    """Structured audit result for each process"""    pid: int    
